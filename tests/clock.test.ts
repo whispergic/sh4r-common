@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { FixedClock, SystemClock, type IClock } from "./clock";
+import { FixedClock, SystemClock, type IClock } from "../src";
 
 describe("SystemClock", () => {
   test("returns the current time", () => {
